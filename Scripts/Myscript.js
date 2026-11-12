@@ -48,6 +48,24 @@ $(document).ready(function () {
         }
     });
 
+    $('#owl_Hits').owlCarousel({
+        items: 5,
+        loop: true,
+        margin: 10,
+        nav: true,
+        dots: false,
+        autoplay: false,
+        smartSpeed: 400,
+        navText: ['&#8249;', '&#8250;'],
+        responsive: {
+            0: { items: 1 },
+            480: { items: 2 },
+            768: { items: 3 },
+            992: { items: 4 },
+            1200: { items: 5 }
+        }
+    });
+
     $(document).on('click', '.bcounter_plus', function () {
     const $counter = $(this).closest('.bcounter');
     const $input = $counter.find('.bcounter_holder');
