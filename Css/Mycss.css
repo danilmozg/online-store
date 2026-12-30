@@ -392,14 +392,33 @@ main {
 
 .Brands_row {
     display: flex;
+    margin: 10px 0;
+    background-color: rgb(255, 255, 255);
 }
 
-
-.content_block a {
-    font-size: 20px;
-    text-decoration: none;
-    color: rgb(80, 103, 135);
+.brands_href {
+    border-radius: 12px;
+    width:116px;
+    height:114px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
+
+.brands_href:hover {
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.brands_href img {
+    width:80px;
+    height:80px;
+}
+
+    .content_block a {
+        font-size: 20px;
+        text-decoration: none;
+        color: rgb(80, 103, 135);
+    }
 
 .carousel {
     height: 327.6px;
